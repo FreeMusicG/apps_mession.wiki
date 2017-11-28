@@ -6,7 +6,7 @@ Your privacy is important to Free Music Go. Our Privacy Policy covers how we col
 We may collect non-personal information, such as data that does not allow direct association with any specific individual. Non-personal data is collected, used, transferred, and disclosed for a number of purposes. These purposes include the use of cookies and other technologies that give us a better understanding of our users' needs. We use information collected from cookies to improve users' experience and the overall quality of our services.
 
 **Collection and Use of Personal Information**
-No personal information will be collected when you are using Video Player. 
+No personal information will be collected when you are using Free Music Go. 
 
 When you use our email support services, we collect your correspondence in order to build up a public knowledge base, which will be available to all users of the site. Your correspondence will most likely not be used verbatim, but paraphrased in an FAQ format.
 We use the information collected through Video Player product: (I) to communicate with you; (II) to process your requests and transactions; (III) to improve the app; (IV) to customize the services and/or products we provide to you; (V) to assist with our product and service development; (VI) to perform marketing analysis; and (VII) for other purposes related to our business.
@@ -15,7 +15,7 @@ We use the information collected through Video Player product: (I) to communicat
 You can also control which social websites you wish to share or upload. 
  
 **Third party accounts**
-Video Player does not store any other third part service passwords. Your account information is not disclosed to Video Player and you are free to cancel any of your social networking website connections with Video Player at any time.
+Free Music Go does not store any other third part service passwords. Your account information is not disclosed to Free Music Go and you are free to cancel any of your social networking website connections with Free Music Go at any time.
 
 **Enforcement**
 We regularly review our own compliance with our Privacy Policy. If you submit a formal written complaint, we will contact you and try our best to resolve the issue.
